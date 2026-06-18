@@ -1,6 +1,7 @@
 # Customer Shopping Behavior Analysis
 
 ## Overview
+Author - Abhinav Tank
 
 This project focuses on analyzing customer shopping behavior using Python, SQL, PostgreSQL, and Power BI. The goal was to transform raw transactional data into actionable business insights by performing data cleaning, exploratory data analysis (EDA), SQL-based business analysis, and dashboard visualization.
 
